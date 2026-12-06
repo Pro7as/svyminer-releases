@@ -17,7 +17,7 @@ chmod +x svyminer smw_engine
 ```
 --pool host:port         pool address
 --user ADDRESS.rig_name  your SVY address + worker name
---device N               GPU index (default 0)
+--device all|0,1         GPUs: all (default) or a list
 ```
 
 Pool and stats: <https://svy.begemod.xyz>
@@ -43,7 +43,7 @@ chmod +x svyminer smw_engine
 ```
 --pool host:port         адрес пула
 --user АДРЕС.имя_рига    ваш адрес SVY + имя воркера
---device N               номер видеокарты (по умолчанию 0)
+--device all|0,1         видеокарты: все (по умолчанию) или список
 ```
 
 Пул и статистика: <https://svy.begemod.xyz>
